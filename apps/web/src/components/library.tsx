@@ -12,7 +12,7 @@ export default function PersonalLibrary() {
 							Open Source
 						</h3>
 						<p className="text-muted-foreground text-sm leading-relaxed">
-							Libraries I've built and shared with the developer community.
+							Projects I've built and shared with the developer community.
 						</p>
 					</div>
 					<div className="hidden overflow-hidden border-l bg-line-repeat md:block" />
