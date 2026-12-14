@@ -195,7 +195,7 @@ export const personalLibrary: Experience[] = [
 		role: "Author & Maintainer",
 		description:
 			"A calm, local-first reminder for thoughts that arrive at the wrong time. Designed with ADHD in mind.",
-		url: "https://ngememoize.vercel.app/",
+		url: "https://sela.akbarsaputrait.tech/",
 		technologies: ["React", "Tauri", "Rust"],
 	},
 	{
